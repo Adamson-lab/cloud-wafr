@@ -1,0 +1,208 @@
+{
+  "schema": "wafr.evidence/v1",
+  "cloud": "aws",
+  "account": "111122223333",
+  "alias": "mbk-prod-payments",
+  "collected_at": "2026-11-26T06:00:00Z",
+  "source": "synthetic-example",
+  "resources": [
+    {
+      "type": "object_storage",
+      "id": "mbk-card-settlement-files",
+      "props": {
+        "encrypted": true,
+        "cmk": true,
+        "public_access": false,
+        "versioning": true,
+        "data_class": "regulated"
+      }
+    },
+    {
+      "type": "object_storage",
+      "id": "mbk-marketing-assets",
+      "props": {
+        "encrypted": true,
+        "cmk": false,
+        "public_access": true,
+        "versioning": false,
+        "data_class": "public"
+      }
+    },
+    {
+      "type": "object_storage",
+      "id": "mbk-fraud-model-artifacts",
+      "props": {
+        "encrypted": true,
+        "cmk": false,
+        "public_access": false,
+        "versioning": true,
+        "data_class": "regulated"
+      }
+    },
+    {
+      "type": "relational_db",
+      "id": "payments-core-pg",
+      "props": {
+        "encrypted": true,
+        "multi_az": true,
+        "backup_retention_days": 35,
+        "public": false,
+        "deletion_protection": true,
+        "criticality": "tier0"
+      }
+    },
+    {
+      "type": "relational_db",
+      "id": "reporting-replica",
+      "props": {
+        "encrypted": false,
+        "multi_az": false,
+        "backup_retention_days": 1,
+        "public": true,
+        "deletion_protection": false,
+        "criticality": "tier2"
+      }
+    },
+    {
+      "type": "network_rule",
+      "id": "sg-0a1-payments-app",
+      "props": {
+        "exposes_admin_to_internet": false
+      }
+    },
+    {
+      "type": "network_rule",
+      "id": "sg-0b2-legacy-jump",
+      "props": {
+        "exposes_admin_to_internet": true
+      }
+    },
+    {
+      "type": "identity_account",
+      "id": "root",
+      "props": {
+        "kind": "root",
+        "mfa_enabled": true
+      }
+    },
+    {
+      "type": "identity_account",
+      "id": "svc-batch-loader",
+      "props": {
+        "kind": "service",
+        "key_age_days": 412,
+        "mfa_enabled": false
+      }
+    },
+    {
+      "type": "identity_account",
+      "id": "a.okafor",
+      "props": {
+        "kind": "human",
+        "privileged": true,
+        "mfa_enabled": true,
+        "key_age_days": 20
+      }
+    },
+    {
+      "type": "identity_account",
+      "id": "t.nwosu",
+      "props": {
+        "kind": "human",
+        "privileged": true,
+        "mfa_enabled": false,
+        "key_age_days": 75
+      }
+    },
+    {
+      "type": "audit_log",
+      "id": "org-trail",
+      "props": {
+        "multi_region": true,
+        "log_integrity": true,
+        "retention_days": 400
+      }
+    },
+    {
+      "type": "kms_key",
+      "id": "key-settlement",
+      "props": {
+        "rotation_enabled": true
+      }
+    },
+    {
+      "type": "kms_key",
+      "id": "key-legacy-batch",
+      "props": {
+        "rotation_enabled": false
+      }
+    },
+    {
+      "type": "budget",
+      "id": "monthly-prod",
+      "props": {
+        "has_alerts": true
+      }
+    },
+    {
+      "type": "compute_group",
+      "id": "asg-payments-api",
+      "props": {
+        "zones": 3,
+        "autoscaling": true,
+        "criticality": "tier0",
+        "idle": false,
+        "avg_cpu_pct": 46,
+        "arch": "arm64"
+      }
+    },
+    {
+      "type": "compute_group",
+      "id": "asg-batch-recon",
+      "props": {
+        "zones": 1,
+        "autoscaling": false,
+        "criticality": "tier1",
+        "idle": false,
+        "avg_cpu_pct": 12,
+        "arch": "x86"
+      }
+    },
+    {
+      "type": "workload",
+      "id": "payments-authorization",
+      "props": {
+        "criticality": "tier0",
+        "iac_managed": true,
+        "runbook_linked": true,
+        "monitoring_alerts": true,
+        "has_owner_tag": true,
+        "has_cost_center_tag": true,
+        "slo_defined": true,
+        "dr_tested_days_ago": 90,
+        "load_tested_days_ago": 200,
+        "region_low_carbon": true,
+        "steady_state": true,
+        "commitment_coverage_pct": 72
+      }
+    },
+    {
+      "type": "workload",
+      "id": "batch-reconciliation",
+      "props": {
+        "criticality": "tier1",
+        "iac_managed": true,
+        "runbook_linked": false,
+        "monitoring_alerts": true,
+        "has_owner_tag": true,
+        "has_cost_center_tag": true,
+        "slo_defined": false,
+        "dr_tested_days_ago": 410,
+        "load_tested_days_ago": 200,
+        "region_low_carbon": false,
+        "steady_state": true,
+        "commitment_coverage_pct": 72
+      }
+    }
+  ]
+}

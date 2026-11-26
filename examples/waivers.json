@@ -1,0 +1,17 @@
+[
+  {
+    "control_id": "SEC-006",
+    "cloud": "aws",
+    "resource": "sg-0b2-legacy-jump",
+    "owner": "head-of-infra@meridian.example",
+    "justification": "Vendor jump host decommission scheduled; compensating IP allow-list in WAF.",
+    "expires": "2027-01-31"
+  },
+  {
+    "control_id": "SEC-010",
+    "resource": "key-legacy-batch",
+    "owner": "ciso-office@meridian.example",
+    "justification": "Key bound to legacy batch format; re-key in Q1.",
+    "expires": "2026-09-30"
+  }
+]

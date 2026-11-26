@@ -1,0 +1,192 @@
+{
+  "schema": "wafr.evidence/v1",
+  "cloud": "azure",
+  "account": "sub-lending-core-0001",
+  "alias": "mbk-lending-core",
+  "collected_at": "2026-11-26T06:00:00Z",
+  "source": "synthetic-example",
+  "resources": [
+    {
+      "type": "object_storage",
+      "id": "stlendingdocs",
+      "props": {
+        "encrypted": true,
+        "cmk": true,
+        "public_access": false,
+        "versioning": true,
+        "data_class": "regulated"
+      }
+    },
+    {
+      "type": "object_storage",
+      "id": "stexportstaging",
+      "props": {
+        "encrypted": true,
+        "cmk": false,
+        "public_access": true,
+        "versioning": false,
+        "data_class": "internal"
+      }
+    },
+    {
+      "type": "relational_db",
+      "id": "sql-loan-origination",
+      "props": {
+        "encrypted": true,
+        "multi_az": true,
+        "backup_retention_days": 14,
+        "public": false,
+        "deletion_protection": true,
+        "criticality": "tier0"
+      }
+    },
+    {
+      "type": "relational_db",
+      "id": "sql-scorecard-dev",
+      "props": {
+        "encrypted": true,
+        "multi_az": false,
+        "backup_retention_days": 7,
+        "public": false,
+        "deletion_protection": false,
+        "criticality": "tier3"
+      }
+    },
+    {
+      "type": "network_rule",
+      "id": "nsg-loan-app",
+      "props": {
+        "exposes_admin_to_internet": false
+      }
+    },
+    {
+      "type": "network_rule",
+      "id": "nsg-vendor-access",
+      "props": {
+        "exposes_admin_to_internet": true
+      }
+    },
+    {
+      "type": "identity_account",
+      "id": "break-glass-1",
+      "props": {
+        "kind": "root",
+        "mfa_enabled": true
+      }
+    },
+    {
+      "type": "identity_account",
+      "id": "p.venter",
+      "props": {
+        "kind": "human",
+        "privileged": true,
+        "mfa_enabled": true,
+        "key_age_days": 10
+      }
+    },
+    {
+      "type": "identity_account",
+      "id": "spn-etl",
+      "props": {
+        "kind": "service",
+        "key_age_days": 210,
+        "mfa_enabled": false
+      }
+    },
+    {
+      "type": "audit_log",
+      "id": "diag-export",
+      "props": {
+        "multi_region": true,
+        "log_integrity": true,
+        "retention_days": 180
+      }
+    },
+    {
+      "type": "kms_key",
+      "id": "kv-key-loans",
+      "props": {
+        "rotation_enabled": true
+      }
+    },
+    {
+      "type": "budget",
+      "id": "sub-budget",
+      "props": {
+        "has_alerts": false
+      }
+    },
+    {
+      "type": "compute_group",
+      "id": "vmss-loan-api",
+      "props": {
+        "zones": 3,
+        "autoscaling": true,
+        "criticality": "tier0",
+        "idle": false,
+        "avg_cpu_pct": 55,
+        "arch": "x86"
+      }
+    },
+    {
+      "type": "compute_group",
+      "id": "vmss-scoring",
+      "props": {
+        "zones": 2,
+        "autoscaling": true,
+        "criticality": "tier1",
+        "idle": false,
+        "avg_cpu_pct": 91,
+        "arch": "x86"
+      }
+    },
+    {
+      "type": "compute_group",
+      "id": "vm-forgotten-poc",
+      "props": {
+        "zones": 1,
+        "autoscaling": false,
+        "criticality": "tier3",
+        "idle": true,
+        "avg_cpu_pct": 2,
+        "arch": "x86"
+      }
+    },
+    {
+      "type": "workload",
+      "id": "loan-origination",
+      "props": {
+        "criticality": "tier0",
+        "iac_managed": false,
+        "runbook_linked": true,
+        "monitoring_alerts": true,
+        "has_owner_tag": true,
+        "has_cost_center_tag": true,
+        "slo_defined": true,
+        "dr_tested_days_ago": 90,
+        "load_tested_days_ago": 500,
+        "region_low_carbon": false,
+        "steady_state": true,
+        "commitment_coverage_pct": 72
+      }
+    },
+    {
+      "type": "workload",
+      "id": "credit-scoring",
+      "props": {
+        "criticality": "tier1",
+        "iac_managed": true,
+        "runbook_linked": true,
+        "monitoring_alerts": true,
+        "has_owner_tag": true,
+        "has_cost_center_tag": false,
+        "slo_defined": true,
+        "dr_tested_days_ago": 90,
+        "load_tested_days_ago": 200,
+        "region_low_carbon": false,
+        "steady_state": true,
+        "commitment_coverage_pct": 22
+      }
+    }
+  ]
+}

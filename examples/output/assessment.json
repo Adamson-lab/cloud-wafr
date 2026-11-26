@@ -1,0 +1,1935 @@
+{
+  "meta": {
+    "tool": "cloud-wafr",
+    "version": "0.1.0",
+    "as_of": "2026-11-26",
+    "generated_at": "2026-11-26T08:39:25+00:00",
+    "accounts": [
+      {
+        "cloud": "aws",
+        "account": "111122223333",
+        "alias": "mbk-prod-payments",
+        "collected_at": "2026-11-26T06:00:00Z"
+      },
+      {
+        "cloud": "azure",
+        "account": "sub-lending-core-0001",
+        "alias": "mbk-lending-core",
+        "collected_at": "2026-11-26T06:00:00Z"
+      },
+      {
+        "cloud": "gcp",
+        "account": "proj-risk-analytics-77",
+        "alias": "mbk-risk-analytics",
+        "collected_at": "2026-11-26T06:00:00Z"
+      }
+    ],
+    "controls": 32
+  },
+  "scores": {
+    "overall": 83.7,
+    "by_cloud": {
+      "aws": 75.1,
+      "azure": 78.9,
+      "gcp": 98.1
+    },
+    "by_pillar": {
+      "security": 85.0,
+      "reliability": 81.3,
+      "operational_excellence": 93.3,
+      "cost_optimization": 79.2,
+      "performance_efficiency": 77.8,
+      "sustainability": 33.3
+    },
+    "by_pillar_cloud": {
+      "security": {
+        "aws": 75.9,
+        "azure": 80.9,
+        "gcp": 100.0
+      },
+      "reliability": {
+        "aws": 60.6,
+        "azure": 87.9,
+        "gcp": 95.5
+      },
+      "operational_excellence": {
+        "aws": 90.0,
+        "azure": 90.0,
+        "gcp": 100.0
+      },
+      "cost_optimization": {
+        "aws": 100.0,
+        "azure": 37.5,
+        "gcp": 100.0
+      },
+      "performance_efficiency": {
+        "aws": 87.5,
+        "azure": 45.8,
+        "gcp": 100.0
+      },
+      "sustainability": {
+        "aws": 50.0,
+        "azure": 0.0,
+        "gcp": 50.0
+      }
+    }
+  },
+  "rating": "Needs Improvement",
+  "critical_open": 4,
+  "evidence_coverage": 99.4,
+  "results": [
+    {
+      "control_id": "SEC-001",
+      "cloud": "aws",
+      "status": "pass",
+      "evaluated": 3,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "SEC-001",
+      "cloud": "azure",
+      "status": "pass",
+      "evaluated": 2,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "SEC-001",
+      "cloud": "gcp",
+      "status": "pass",
+      "evaluated": 2,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "SEC-002",
+      "cloud": "aws",
+      "status": "fail",
+      "evaluated": 3,
+      "failing": 1,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "SEC-002",
+      "cloud": "azure",
+      "status": "fail",
+      "evaluated": 2,
+      "failing": 1,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "SEC-002",
+      "cloud": "gcp",
+      "status": "pass",
+      "evaluated": 2,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "SEC-003",
+      "cloud": "aws",
+      "status": "fail",
+      "evaluated": 2,
+      "failing": 1,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "SEC-003",
+      "cloud": "azure",
+      "status": "pass",
+      "evaluated": 1,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "SEC-003",
+      "cloud": "gcp",
+      "status": "pass",
+      "evaluated": 1,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "SEC-004",
+      "cloud": "aws",
+      "status": "fail",
+      "evaluated": 2,
+      "failing": 1,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "SEC-004",
+      "cloud": "azure",
+      "status": "pass",
+      "evaluated": 2,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "SEC-004",
+      "cloud": "gcp",
+      "status": "pass",
+      "evaluated": 1,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "SEC-005",
+      "cloud": "aws",
+      "status": "fail",
+      "evaluated": 2,
+      "failing": 1,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "SEC-005",
+      "cloud": "azure",
+      "status": "pass",
+      "evaluated": 2,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "SEC-005",
+      "cloud": "gcp",
+      "status": "pass",
+      "evaluated": 1,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "SEC-006",
+      "cloud": "aws",
+      "status": "waived",
+      "evaluated": 2,
+      "failing": 0,
+      "waived": 1,
+      "unknown": 0
+    },
+    {
+      "control_id": "SEC-006",
+      "cloud": "azure",
+      "status": "fail",
+      "evaluated": 2,
+      "failing": 1,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "SEC-006",
+      "cloud": "gcp",
+      "status": "pass",
+      "evaluated": 1,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "SEC-007",
+      "cloud": "aws",
+      "status": "pass",
+      "evaluated": 1,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "SEC-007",
+      "cloud": "azure",
+      "status": "pass",
+      "evaluated": 1,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "SEC-007",
+      "cloud": "gcp",
+      "status": "pass",
+      "evaluated": 1,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "SEC-008",
+      "cloud": "aws",
+      "status": "fail",
+      "evaluated": 2,
+      "failing": 1,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "SEC-008",
+      "cloud": "azure",
+      "status": "pass",
+      "evaluated": 1,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "SEC-008",
+      "cloud": "gcp",
+      "status": "na",
+      "evaluated": 0,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "SEC-009",
+      "cloud": "aws",
+      "status": "fail",
+      "evaluated": 3,
+      "failing": 1,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "SEC-009",
+      "cloud": "azure",
+      "status": "fail",
+      "evaluated": 2,
+      "failing": 1,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "SEC-009",
+      "cloud": "gcp",
+      "status": "pass",
+      "evaluated": 1,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "SEC-010",
+      "cloud": "aws",
+      "status": "fail",
+      "evaluated": 2,
+      "failing": 1,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "SEC-010",
+      "cloud": "azure",
+      "status": "pass",
+      "evaluated": 1,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "SEC-010",
+      "cloud": "gcp",
+      "status": "pass",
+      "evaluated": 1,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "SEC-011",
+      "cloud": "aws",
+      "status": "pass",
+      "evaluated": 1,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "SEC-011",
+      "cloud": "azure",
+      "status": "pass",
+      "evaluated": 1,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "SEC-011",
+      "cloud": "gcp",
+      "status": "pass",
+      "evaluated": 1,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "SEC-012",
+      "cloud": "aws",
+      "status": "pass",
+      "evaluated": 1,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "SEC-012",
+      "cloud": "azure",
+      "status": "fail",
+      "evaluated": 1,
+      "failing": 1,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "SEC-012",
+      "cloud": "gcp",
+      "status": "unknown",
+      "evaluated": 1,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 1
+    },
+    {
+      "control_id": "REL-001",
+      "cloud": "aws",
+      "status": "pass",
+      "evaluated": 1,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "REL-001",
+      "cloud": "azure",
+      "status": "pass",
+      "evaluated": 1,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "REL-001",
+      "cloud": "gcp",
+      "status": "pass",
+      "evaluated": 1,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "REL-002",
+      "cloud": "aws",
+      "status": "fail",
+      "evaluated": 2,
+      "failing": 1,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "REL-002",
+      "cloud": "azure",
+      "status": "pass",
+      "evaluated": 2,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "REL-002",
+      "cloud": "gcp",
+      "status": "pass",
+      "evaluated": 1,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "REL-003",
+      "cloud": "aws",
+      "status": "fail",
+      "evaluated": 2,
+      "failing": 1,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "REL-003",
+      "cloud": "azure",
+      "status": "fail",
+      "evaluated": 2,
+      "failing": 1,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "REL-003",
+      "cloud": "gcp",
+      "status": "pass",
+      "evaluated": 1,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "REL-004",
+      "cloud": "aws",
+      "status": "fail",
+      "evaluated": 2,
+      "failing": 1,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "REL-004",
+      "cloud": "azure",
+      "status": "pass",
+      "evaluated": 2,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "REL-004",
+      "cloud": "gcp",
+      "status": "pass",
+      "evaluated": 1,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "REL-005",
+      "cloud": "aws",
+      "status": "fail",
+      "evaluated": 2,
+      "failing": 1,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "REL-005",
+      "cloud": "azure",
+      "status": "fail",
+      "evaluated": 3,
+      "failing": 1,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "REL-005",
+      "cloud": "gcp",
+      "status": "pass",
+      "evaluated": 1,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "REL-006",
+      "cloud": "aws",
+      "status": "fail",
+      "evaluated": 2,
+      "failing": 1,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "REL-006",
+      "cloud": "azure",
+      "status": "pass",
+      "evaluated": 2,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "REL-006",
+      "cloud": "gcp",
+      "status": "pass",
+      "evaluated": 1,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "REL-007",
+      "cloud": "aws",
+      "status": "fail",
+      "evaluated": 3,
+      "failing": 1,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "REL-007",
+      "cloud": "azure",
+      "status": "fail",
+      "evaluated": 2,
+      "failing": 1,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "REL-007",
+      "cloud": "gcp",
+      "status": "fail",
+      "evaluated": 2,
+      "failing": 1,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "REL-008",
+      "cloud": "aws",
+      "status": "fail",
+      "evaluated": 2,
+      "failing": 1,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "REL-008",
+      "cloud": "azure",
+      "status": "pass",
+      "evaluated": 2,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "REL-008",
+      "cloud": "gcp",
+      "status": "pass",
+      "evaluated": 1,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "OPS-001",
+      "cloud": "aws",
+      "status": "pass",
+      "evaluated": 2,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "OPS-001",
+      "cloud": "azure",
+      "status": "fail",
+      "evaluated": 2,
+      "failing": 1,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "OPS-001",
+      "cloud": "gcp",
+      "status": "pass",
+      "evaluated": 1,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "OPS-002",
+      "cloud": "aws",
+      "status": "fail",
+      "evaluated": 2,
+      "failing": 1,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "OPS-002",
+      "cloud": "azure",
+      "status": "pass",
+      "evaluated": 2,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "OPS-002",
+      "cloud": "gcp",
+      "status": "pass",
+      "evaluated": 1,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "OPS-003",
+      "cloud": "aws",
+      "status": "pass",
+      "evaluated": 2,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "OPS-003",
+      "cloud": "azure",
+      "status": "pass",
+      "evaluated": 2,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "OPS-003",
+      "cloud": "gcp",
+      "status": "pass",
+      "evaluated": 1,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "OPS-004",
+      "cloud": "aws",
+      "status": "pass",
+      "evaluated": 2,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "OPS-004",
+      "cloud": "azure",
+      "status": "pass",
+      "evaluated": 2,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "OPS-004",
+      "cloud": "gcp",
+      "status": "pass",
+      "evaluated": 1,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "COST-001",
+      "cloud": "aws",
+      "status": "pass",
+      "evaluated": 1,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "COST-001",
+      "cloud": "azure",
+      "status": "fail",
+      "evaluated": 1,
+      "failing": 1,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "COST-001",
+      "cloud": "gcp",
+      "status": "pass",
+      "evaluated": 1,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "COST-002",
+      "cloud": "aws",
+      "status": "pass",
+      "evaluated": 2,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "COST-002",
+      "cloud": "azure",
+      "status": "fail",
+      "evaluated": 2,
+      "failing": 1,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "COST-002",
+      "cloud": "gcp",
+      "status": "pass",
+      "evaluated": 1,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "COST-003",
+      "cloud": "aws",
+      "status": "pass",
+      "evaluated": 2,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "COST-003",
+      "cloud": "azure",
+      "status": "fail",
+      "evaluated": 3,
+      "failing": 1,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "COST-003",
+      "cloud": "gcp",
+      "status": "pass",
+      "evaluated": 1,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "COST-004",
+      "cloud": "aws",
+      "status": "pass",
+      "evaluated": 2,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "COST-004",
+      "cloud": "azure",
+      "status": "fail",
+      "evaluated": 2,
+      "failing": 1,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "COST-004",
+      "cloud": "gcp",
+      "status": "pass",
+      "evaluated": 1,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "PERF-001",
+      "cloud": "aws",
+      "status": "fail",
+      "evaluated": 2,
+      "failing": 1,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "PERF-001",
+      "cloud": "azure",
+      "status": "fail",
+      "evaluated": 3,
+      "failing": 2,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "PERF-001",
+      "cloud": "gcp",
+      "status": "pass",
+      "evaluated": 1,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "PERF-002",
+      "cloud": "aws",
+      "status": "pass",
+      "evaluated": 2,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "PERF-002",
+      "cloud": "azure",
+      "status": "fail",
+      "evaluated": 2,
+      "failing": 1,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "PERF-002",
+      "cloud": "gcp",
+      "status": "pass",
+      "evaluated": 1,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "SUS-001",
+      "cloud": "aws",
+      "status": "fail",
+      "evaluated": 2,
+      "failing": 1,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "SUS-001",
+      "cloud": "azure",
+      "status": "fail",
+      "evaluated": 2,
+      "failing": 2,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "SUS-001",
+      "cloud": "gcp",
+      "status": "pass",
+      "evaluated": 1,
+      "failing": 0,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "SUS-002",
+      "cloud": "aws",
+      "status": "fail",
+      "evaluated": 2,
+      "failing": 1,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "SUS-002",
+      "cloud": "azure",
+      "status": "fail",
+      "evaluated": 3,
+      "failing": 3,
+      "waived": 0,
+      "unknown": 0
+    },
+    {
+      "control_id": "SUS-002",
+      "cloud": "gcp",
+      "status": "fail",
+      "evaluated": 1,
+      "failing": 1,
+      "waived": 0,
+      "unknown": 0
+    }
+  ],
+  "findings": [
+    {
+      "control_id": "SEC-002",
+      "cloud": "aws",
+      "account": "111122223333",
+      "resource_id": "mbk-marketing-assets",
+      "status": "fail",
+      "severity": "critical",
+      "pillar": "security",
+      "detail": "public_access=True (required: eq False)",
+      "waiver": null
+    },
+    {
+      "control_id": "SEC-002",
+      "cloud": "azure",
+      "account": "sub-lending-core-0001",
+      "resource_id": "stexportstaging",
+      "status": "fail",
+      "severity": "critical",
+      "pillar": "security",
+      "detail": "public_access=True (required: eq False)",
+      "waiver": null
+    },
+    {
+      "control_id": "SEC-003",
+      "cloud": "aws",
+      "account": "111122223333",
+      "resource_id": "mbk-fraud-model-artifacts",
+      "status": "fail",
+      "severity": "medium",
+      "pillar": "security",
+      "detail": "cmk=False (required: eq True)",
+      "waiver": null
+    },
+    {
+      "control_id": "SEC-004",
+      "cloud": "aws",
+      "account": "111122223333",
+      "resource_id": "reporting-replica",
+      "status": "fail",
+      "severity": "high",
+      "pillar": "security",
+      "detail": "encrypted=False (required: eq True)",
+      "waiver": null
+    },
+    {
+      "control_id": "SEC-005",
+      "cloud": "aws",
+      "account": "111122223333",
+      "resource_id": "reporting-replica",
+      "status": "fail",
+      "severity": "critical",
+      "pillar": "security",
+      "detail": "public=True (required: eq False)",
+      "waiver": null
+    },
+    {
+      "control_id": "SEC-006",
+      "cloud": "aws",
+      "account": "111122223333",
+      "resource_id": "sg-0b2-legacy-jump",
+      "status": "waived",
+      "severity": "critical",
+      "pillar": "security",
+      "detail": "exposes_admin_to_internet=True (required: eq False)",
+      "waiver": {
+        "control_id": "SEC-006",
+        "cloud": "aws",
+        "resource": "sg-0b2-legacy-jump",
+        "owner": "head-of-infra@meridian.example",
+        "justification": "Vendor jump host decommission scheduled; compensating IP allow-list in WAF.",
+        "expires": "2027-01-31"
+      }
+    },
+    {
+      "control_id": "SEC-006",
+      "cloud": "azure",
+      "account": "sub-lending-core-0001",
+      "resource_id": "nsg-vendor-access",
+      "status": "fail",
+      "severity": "critical",
+      "pillar": "security",
+      "detail": "exposes_admin_to_internet=True (required: eq False)",
+      "waiver": null
+    },
+    {
+      "control_id": "SEC-008",
+      "cloud": "aws",
+      "account": "111122223333",
+      "resource_id": "t.nwosu",
+      "status": "fail",
+      "severity": "high",
+      "pillar": "security",
+      "detail": "mfa_enabled=False (required: eq True)",
+      "waiver": null
+    },
+    {
+      "control_id": "SEC-009",
+      "cloud": "aws",
+      "account": "111122223333",
+      "resource_id": "svc-batch-loader",
+      "status": "fail",
+      "severity": "medium",
+      "pillar": "security",
+      "detail": "key_age_days=412 (required: lte 90)",
+      "waiver": null
+    },
+    {
+      "control_id": "SEC-009",
+      "cloud": "azure",
+      "account": "sub-lending-core-0001",
+      "resource_id": "spn-etl",
+      "status": "fail",
+      "severity": "medium",
+      "pillar": "security",
+      "detail": "key_age_days=210 (required: lte 90)",
+      "waiver": null
+    },
+    {
+      "control_id": "SEC-010",
+      "cloud": "aws",
+      "account": "111122223333",
+      "resource_id": "key-legacy-batch",
+      "status": "fail",
+      "severity": "medium",
+      "pillar": "security",
+      "detail": "rotation_enabled=False (required: eq True)",
+      "waiver": null
+    },
+    {
+      "control_id": "SEC-012",
+      "cloud": "azure",
+      "account": "sub-lending-core-0001",
+      "resource_id": "diag-export",
+      "status": "fail",
+      "severity": "medium",
+      "pillar": "security",
+      "detail": "retention_days=180 (required: gte 365)",
+      "waiver": null
+    },
+    {
+      "control_id": "SEC-012",
+      "cloud": "gcp",
+      "account": "proj-risk-analytics-77",
+      "resource_id": "org-log-sink",
+      "status": "unknown",
+      "severity": "medium",
+      "pillar": "security",
+      "detail": "no evidence for: retention_days",
+      "waiver": null
+    },
+    {
+      "control_id": "REL-002",
+      "cloud": "aws",
+      "account": "111122223333",
+      "resource_id": "reporting-replica",
+      "status": "fail",
+      "severity": "medium",
+      "pillar": "reliability",
+      "detail": "backup_retention_days=1 (required: gte 7)",
+      "waiver": null
+    },
+    {
+      "control_id": "REL-003",
+      "cloud": "aws",
+      "account": "111122223333",
+      "resource_id": "reporting-replica",
+      "status": "fail",
+      "severity": "medium",
+      "pillar": "reliability",
+      "detail": "deletion_protection=False (required: eq True)",
+      "waiver": null
+    },
+    {
+      "control_id": "REL-003",
+      "cloud": "azure",
+      "account": "sub-lending-core-0001",
+      "resource_id": "sql-scorecard-dev",
+      "status": "fail",
+      "severity": "medium",
+      "pillar": "reliability",
+      "detail": "deletion_protection=False (required: eq True)",
+      "waiver": null
+    },
+    {
+      "control_id": "REL-004",
+      "cloud": "aws",
+      "account": "111122223333",
+      "resource_id": "asg-batch-recon",
+      "status": "fail",
+      "severity": "high",
+      "pillar": "reliability",
+      "detail": "zones=1 (required: gte 2)",
+      "waiver": null
+    },
+    {
+      "control_id": "REL-005",
+      "cloud": "aws",
+      "account": "111122223333",
+      "resource_id": "asg-batch-recon",
+      "status": "fail",
+      "severity": "medium",
+      "pillar": "reliability",
+      "detail": "autoscaling=False (required: eq True)",
+      "waiver": null
+    },
+    {
+      "control_id": "REL-005",
+      "cloud": "azure",
+      "account": "sub-lending-core-0001",
+      "resource_id": "vm-forgotten-poc",
+      "status": "fail",
+      "severity": "medium",
+      "pillar": "reliability",
+      "detail": "autoscaling=False (required: eq True)",
+      "waiver": null
+    },
+    {
+      "control_id": "REL-006",
+      "cloud": "aws",
+      "account": "111122223333",
+      "resource_id": "batch-reconciliation",
+      "status": "fail",
+      "severity": "high",
+      "pillar": "reliability",
+      "detail": "dr_tested_days_ago=410 (required: lte 180)",
+      "waiver": null
+    },
+    {
+      "control_id": "REL-007",
+      "cloud": "aws",
+      "account": "111122223333",
+      "resource_id": "mbk-marketing-assets",
+      "status": "fail",
+      "severity": "medium",
+      "pillar": "reliability",
+      "detail": "versioning=False (required: eq True)",
+      "waiver": null
+    },
+    {
+      "control_id": "REL-007",
+      "cloud": "azure",
+      "account": "sub-lending-core-0001",
+      "resource_id": "stexportstaging",
+      "status": "fail",
+      "severity": "medium",
+      "pillar": "reliability",
+      "detail": "versioning=False (required: eq True)",
+      "waiver": null
+    },
+    {
+      "control_id": "REL-007",
+      "cloud": "gcp",
+      "account": "proj-risk-analytics-77",
+      "resource_id": "mbk-ml-scratch",
+      "status": "fail",
+      "severity": "medium",
+      "pillar": "reliability",
+      "detail": "versioning=False (required: eq True)",
+      "waiver": null
+    },
+    {
+      "control_id": "REL-008",
+      "cloud": "aws",
+      "account": "111122223333",
+      "resource_id": "batch-reconciliation",
+      "status": "fail",
+      "severity": "medium",
+      "pillar": "reliability",
+      "detail": "slo_defined=False (required: eq True)",
+      "waiver": null
+    },
+    {
+      "control_id": "OPS-001",
+      "cloud": "azure",
+      "account": "sub-lending-core-0001",
+      "resource_id": "loan-origination",
+      "status": "fail",
+      "severity": "medium",
+      "pillar": "operational_excellence",
+      "detail": "iac_managed=False (required: eq True)",
+      "waiver": null
+    },
+    {
+      "control_id": "OPS-002",
+      "cloud": "aws",
+      "account": "111122223333",
+      "resource_id": "batch-reconciliation",
+      "status": "fail",
+      "severity": "medium",
+      "pillar": "operational_excellence",
+      "detail": "runbook_linked=False (required: eq True)",
+      "waiver": null
+    },
+    {
+      "control_id": "COST-001",
+      "cloud": "azure",
+      "account": "sub-lending-core-0001",
+      "resource_id": "sub-budget",
+      "status": "fail",
+      "severity": "medium",
+      "pillar": "cost_optimization",
+      "detail": "has_alerts=False (required: eq True)",
+      "waiver": null
+    },
+    {
+      "control_id": "COST-002",
+      "cloud": "azure",
+      "account": "sub-lending-core-0001",
+      "resource_id": "credit-scoring",
+      "status": "fail",
+      "severity": "low",
+      "pillar": "cost_optimization",
+      "detail": "has_cost_center_tag=False (required: eq True)",
+      "waiver": null
+    },
+    {
+      "control_id": "COST-003",
+      "cloud": "azure",
+      "account": "sub-lending-core-0001",
+      "resource_id": "vm-forgotten-poc",
+      "status": "fail",
+      "severity": "medium",
+      "pillar": "cost_optimization",
+      "detail": "idle=True (required: eq False)",
+      "waiver": null
+    },
+    {
+      "control_id": "COST-004",
+      "cloud": "azure",
+      "account": "sub-lending-core-0001",
+      "resource_id": "credit-scoring",
+      "status": "fail",
+      "severity": "low",
+      "pillar": "cost_optimization",
+      "detail": "commitment_coverage_pct=22 (required: gte 60)",
+      "waiver": null
+    },
+    {
+      "control_id": "PERF-001",
+      "cloud": "aws",
+      "account": "111122223333",
+      "resource_id": "asg-batch-recon",
+      "status": "fail",
+      "severity": "low",
+      "pillar": "performance_efficiency",
+      "detail": "avg_cpu_pct=12 (required: gte 20)",
+      "waiver": null
+    },
+    {
+      "control_id": "PERF-001",
+      "cloud": "azure",
+      "account": "sub-lending-core-0001",
+      "resource_id": "vmss-scoring",
+      "status": "fail",
+      "severity": "low",
+      "pillar": "performance_efficiency",
+      "detail": "avg_cpu_pct=91 (required: lte 85)",
+      "waiver": null
+    },
+    {
+      "control_id": "PERF-001",
+      "cloud": "azure",
+      "account": "sub-lending-core-0001",
+      "resource_id": "vm-forgotten-poc",
+      "status": "fail",
+      "severity": "low",
+      "pillar": "performance_efficiency",
+      "detail": "avg_cpu_pct=2 (required: gte 20)",
+      "waiver": null
+    },
+    {
+      "control_id": "PERF-002",
+      "cloud": "azure",
+      "account": "sub-lending-core-0001",
+      "resource_id": "loan-origination",
+      "status": "fail",
+      "severity": "medium",
+      "pillar": "performance_efficiency",
+      "detail": "load_tested_days_ago=500 (required: lte 365)",
+      "waiver": null
+    },
+    {
+      "control_id": "SUS-001",
+      "cloud": "aws",
+      "account": "111122223333",
+      "resource_id": "batch-reconciliation",
+      "status": "fail",
+      "severity": "low",
+      "pillar": "sustainability",
+      "detail": "region_low_carbon=False (required: eq True)",
+      "waiver": null
+    },
+    {
+      "control_id": "SUS-001",
+      "cloud": "azure",
+      "account": "sub-lending-core-0001",
+      "resource_id": "loan-origination",
+      "status": "fail",
+      "severity": "low",
+      "pillar": "sustainability",
+      "detail": "region_low_carbon=False (required: eq True)",
+      "waiver": null
+    },
+    {
+      "control_id": "SUS-001",
+      "cloud": "azure",
+      "account": "sub-lending-core-0001",
+      "resource_id": "credit-scoring",
+      "status": "fail",
+      "severity": "low",
+      "pillar": "sustainability",
+      "detail": "region_low_carbon=False (required: eq True)",
+      "waiver": null
+    },
+    {
+      "control_id": "SUS-002",
+      "cloud": "aws",
+      "account": "111122223333",
+      "resource_id": "asg-batch-recon",
+      "status": "fail",
+      "severity": "low",
+      "pillar": "sustainability",
+      "detail": "arch='x86' (required: in ['arm64'])",
+      "waiver": null
+    },
+    {
+      "control_id": "SUS-002",
+      "cloud": "azure",
+      "account": "sub-lending-core-0001",
+      "resource_id": "vmss-loan-api",
+      "status": "fail",
+      "severity": "low",
+      "pillar": "sustainability",
+      "detail": "arch='x86' (required: in ['arm64'])",
+      "waiver": null
+    },
+    {
+      "control_id": "SUS-002",
+      "cloud": "azure",
+      "account": "sub-lending-core-0001",
+      "resource_id": "vmss-scoring",
+      "status": "fail",
+      "severity": "low",
+      "pillar": "sustainability",
+      "detail": "arch='x86' (required: in ['arm64'])",
+      "waiver": null
+    },
+    {
+      "control_id": "SUS-002",
+      "cloud": "azure",
+      "account": "sub-lending-core-0001",
+      "resource_id": "vm-forgotten-poc",
+      "status": "fail",
+      "severity": "low",
+      "pillar": "sustainability",
+      "detail": "arch='x86' (required: in ['arm64'])",
+      "waiver": null
+    },
+    {
+      "control_id": "SUS-002",
+      "cloud": "gcp",
+      "account": "proj-risk-analytics-77",
+      "resource_id": "mig-risk-engine",
+      "status": "fail",
+      "severity": "low",
+      "pillar": "sustainability",
+      "detail": "arch='x86' (required: in ['arm64'])",
+      "waiver": null
+    }
+  ],
+  "top_risks": [
+    {
+      "control_id": "SEC-002",
+      "title": "Object storage not publicly accessible",
+      "severity": "critical",
+      "pillar": "security",
+      "why": "Public storage is the most common root cause of headline-grade data leaks.",
+      "remediation": "Block public access at the org/management-group/folder level, not per bucket.",
+      "failing_resources": 2,
+      "clouds": [
+        "aws",
+        "azure"
+      ],
+      "risk_index": 20,
+      "sample": [
+        "aws:mbk-marketing-assets",
+        "azure:stexportstaging"
+      ],
+      "compliance": [
+        "NIST 800-53 AC-3",
+        "ISO 27001 A.8.3"
+      ]
+    },
+    {
+      "control_id": "SEC-005",
+      "title": "Databases not publicly reachable",
+      "severity": "critical",
+      "pillar": "security",
+      "why": "A database with a public endpoint is one credential-stuffing run from an incident.",
+      "remediation": "Disable public endpoints; use private connectivity (PrivateLink/Private Endpoint/PSC).",
+      "failing_resources": 1,
+      "clouds": [
+        "aws"
+      ],
+      "risk_index": 10,
+      "sample": [
+        "aws:reporting-replica"
+      ],
+      "compliance": [
+        "NIST 800-53 SC-7",
+        "PCI DSS 4.0 1.4"
+      ]
+    },
+    {
+      "control_id": "SEC-006",
+      "title": "No administrative ports exposed to the internet",
+      "severity": "critical",
+      "pillar": "security",
+      "why": "Open SSH/RDP to 0.0.0.0/0 is continuously scanned and exploited within minutes.",
+      "remediation": "Remove the rule; use session manager / bastion / IAP with MFA and logging.",
+      "failing_resources": 1,
+      "clouds": [
+        "azure"
+      ],
+      "risk_index": 10,
+      "sample": [
+        "azure:nsg-vendor-access"
+      ],
+      "compliance": [
+        "NIST 800-53 SC-7",
+        "PCI DSS 4.0 1.3"
+      ]
+    },
+    {
+      "control_id": "REL-007",
+      "title": "Object storage versioning / soft-delete enabled",
+      "severity": "medium",
+      "pillar": "reliability",
+      "why": "Versioning is the cheapest defence against overwrite and ransomware events.",
+      "remediation": "Enable versioning or soft-delete with lifecycle rules to control cost.",
+      "failing_resources": 3,
+      "clouds": [
+        "aws",
+        "azure",
+        "gcp"
+      ],
+      "risk_index": 9,
+      "sample": [
+        "aws:mbk-marketing-assets",
+        "azure:stexportstaging",
+        "gcp:mbk-ml-scratch"
+      ],
+      "compliance": []
+    },
+    {
+      "control_id": "REL-004",
+      "title": "Tier-0/1 compute spans at least two zones",
+      "severity": "high",
+      "pillar": "reliability",
+      "why": "Single-zone compute makes an availability-zone event a customer-facing outage.",
+      "remediation": "Spread instance groups / scale sets / MIGs across >= 2 zones behind a zonal-aware LB.",
+      "failing_resources": 1,
+      "clouds": [
+        "aws"
+      ],
+      "risk_index": 6,
+      "sample": [
+        "aws:asg-batch-recon"
+      ],
+      "compliance": [
+        "DORA Art. 11"
+      ]
+    },
+    {
+      "control_id": "REL-006",
+      "title": "Disaster recovery exercised within 180 days",
+      "severity": "high",
+      "pillar": "reliability",
+      "why": "An untested recovery plan is a hypothesis; regulators now ask for evidence of testing.",
+      "remediation": "Run and record a failover/restore exercise at least twice a year for tier-0/1.",
+      "failing_resources": 1,
+      "clouds": [
+        "aws"
+      ],
+      "risk_index": 6,
+      "sample": [
+        "aws:batch-reconciliation"
+      ],
+      "compliance": [
+        "DORA Art. 11-12",
+        "FFIEC BCM",
+        "NIST 800-53 CP-4"
+      ]
+    },
+    {
+      "control_id": "SEC-004",
+      "title": "Relational databases encrypted at rest",
+      "severity": "high",
+      "pillar": "security",
+      "why": "System-of-record databases hold the data a breach notice is written about.",
+      "remediation": "Enable storage encryption; for existing unencrypted DBs, snapshot-copy-restore with encryption.",
+      "failing_resources": 1,
+      "clouds": [
+        "aws"
+      ],
+      "risk_index": 6,
+      "sample": [
+        "aws:reporting-replica"
+      ],
+      "compliance": [
+        "NIST 800-53 SC-28",
+        "PCI DSS 4.0 3.5"
+      ]
+    },
+    {
+      "control_id": "SEC-008",
+      "title": "Privileged human identities protected by MFA",
+      "severity": "high",
+      "pillar": "security",
+      "why": "Privileged users are the primary target of phishing and token theft.",
+      "remediation": "Enforce phishing-resistant MFA through the IdP; remove local cloud users.",
+      "failing_resources": 1,
+      "clouds": [
+        "aws"
+      ],
+      "risk_index": 6,
+      "sample": [
+        "aws:t.nwosu"
+      ],
+      "compliance": [
+        "NIST 800-53 IA-2(1)",
+        "PCI DSS 4.0 8.4"
+      ]
+    },
+    {
+      "control_id": "REL-003",
+      "title": "Database deletion protection enabled",
+      "severity": "medium",
+      "pillar": "reliability",
+      "why": "One mistyped command should not be able to delete a system of record.",
+      "remediation": "Enable deletion protection and restrict who can disable it.",
+      "failing_resources": 2,
+      "clouds": [
+        "aws",
+        "azure"
+      ],
+      "risk_index": 6,
+      "sample": [
+        "aws:reporting-replica",
+        "azure:sql-scorecard-dev"
+      ],
+      "compliance": [
+        "NIST 800-53 CP-9"
+      ]
+    },
+    {
+      "control_id": "REL-005",
+      "title": "Compute groups scale automatically",
+      "severity": "medium",
+      "pillar": "reliability",
+      "why": "Static capacity fails under surge and wastes money off-peak.",
+      "remediation": "Enable autoscaling with tested min/max and health-based replacement.",
+      "failing_resources": 2,
+      "clouds": [
+        "aws",
+        "azure"
+      ],
+      "risk_index": 6,
+      "sample": [
+        "aws:asg-batch-recon",
+        "azure:vm-forgotten-poc"
+      ],
+      "compliance": []
+    },
+    {
+      "control_id": "SEC-009",
+      "title": "Long-lived credentials rotated within 90 days",
+      "severity": "medium",
+      "pillar": "security",
+      "why": "Stale static keys are the credential most often found in leaked repositories.",
+      "remediation": "Replace static keys with workload identity/federation; rotate any that remain.",
+      "failing_resources": 2,
+      "clouds": [
+        "aws",
+        "azure"
+      ],
+      "risk_index": 6,
+      "sample": [
+        "aws:svc-batch-loader",
+        "azure:spn-etl"
+      ],
+      "compliance": [
+        "NIST 800-53 IA-5",
+        "PCI DSS 4.0 8.3"
+      ]
+    },
+    {
+      "control_id": "SUS-002",
+      "title": "Efficient processor architecture used",
+      "severity": "low",
+      "pillar": "sustainability",
+      "why": "Efficient silicon reduces both cost and energy per unit of work.",
+      "remediation": "Evaluate Graviton / Cobalt / Axion-class instances for supported workloads.",
+      "failing_resources": 5,
+      "clouds": [
+        "aws",
+        "azure",
+        "gcp"
+      ],
+      "risk_index": 5,
+      "sample": [
+        "aws:asg-batch-recon",
+        "azure:vmss-loan-api",
+        "azure:vmss-scoring",
+        "azure:vm-forgotten-poc",
+        "gcp:mig-risk-engine"
+      ],
+      "compliance": []
+    },
+    {
+      "control_id": "COST-001",
+      "title": "Budgets with alerting exist for every account",
+      "severity": "medium",
+      "pillar": "cost_optimization",
+      "why": "Cost anomalies discovered at month-end have already been paid for.",
+      "remediation": "Create budgets with forecast and actual alerts routed to the owning team.",
+      "failing_resources": 1,
+      "clouds": [
+        "azure"
+      ],
+      "risk_index": 3,
+      "sample": [
+        "azure:sub-budget"
+      ],
+      "compliance": []
+    },
+    {
+      "control_id": "COST-003",
+      "title": "No idle compute",
+      "severity": "medium",
+      "pillar": "cost_optimization",
+      "why": "Idle capacity is pure waste that rarely appears on an incident dashboard.",
+      "remediation": "Schedule, downsize or decommission; automate with lifecycle tags.",
+      "failing_resources": 1,
+      "clouds": [
+        "azure"
+      ],
+      "risk_index": 3,
+      "sample": [
+        "azure:vm-forgotten-poc"
+      ],
+      "compliance": []
+    },
+    {
+      "control_id": "OPS-001",
+      "title": "Workloads deployed through infrastructure-as-code",
+      "severity": "medium",
+      "pillar": "operational_excellence",
+      "why": "Hand-built infrastructure cannot be reviewed, reproduced or audited.",
+      "remediation": "Move to IaC with peer review, drift detection and policy-as-code gates.",
+      "failing_resources": 1,
+      "clouds": [
+        "azure"
+      ],
+      "risk_index": 3,
+      "sample": [
+        "azure:loan-origination"
+      ],
+      "compliance": [
+        "NIST 800-53 CM-2",
+        "SOX ITGC change mgmt"
+      ]
+    },
+    {
+      "control_id": "OPS-002",
+      "title": "Runbooks linked to workloads",
+      "severity": "medium",
+      "pillar": "operational_excellence",
+      "why": "Mean-time-to-recover is dominated by how fast on-call can find the right procedure.",
+      "remediation": "Link a tested runbook to each service in the CMDB / service catalog.",
+      "failing_resources": 1,
+      "clouds": [
+        "aws"
+      ],
+      "risk_index": 3,
+      "sample": [
+        "aws:batch-reconciliation"
+      ],
+      "compliance": []
+    },
+    {
+      "control_id": "PERF-002",
+      "title": "Load tested within the last 365 days",
+      "severity": "medium",
+      "pillar": "performance_efficiency",
+      "why": "Peak events find the capacity limits you did not test.",
+      "remediation": "Run production-like load tests before peak seasons and major changes.",
+      "failing_resources": 1,
+      "clouds": [
+        "azure"
+      ],
+      "risk_index": 3,
+      "sample": [
+        "azure:loan-origination"
+      ],
+      "compliance": []
+    },
+    {
+      "control_id": "REL-002",
+      "title": "Database backups retained at least 7 days",
+      "severity": "medium",
+      "pillar": "reliability",
+      "why": "Short retention converts ransomware or bad deploys into permanent data loss.",
+      "remediation": "Set retention >= 7 days; add cross-region/immutable copies for tier-0.",
+      "failing_resources": 1,
+      "clouds": [
+        "aws"
+      ],
+      "risk_index": 3,
+      "sample": [
+        "aws:reporting-replica"
+      ],
+      "compliance": [
+        "NIST 800-53 CP-9"
+      ]
+    },
+    {
+      "control_id": "REL-008",
+      "title": "Service-level objectives defined",
+      "severity": "medium",
+      "pillar": "reliability",
+      "why": "Without SLOs there is no objective basis for reliability investment or incident severity.",
+      "remediation": "Define customer-centric SLIs/SLOs and error budgets for each tier-0/1 service.",
+      "failing_resources": 1,
+      "clouds": [
+        "aws"
+      ],
+      "risk_index": 3,
+      "sample": [
+        "aws:batch-reconciliation"
+      ],
+      "compliance": []
+    },
+    {
+      "control_id": "SEC-003",
+      "title": "Customer-managed keys for regulated data",
+      "severity": "medium",
+      "pillar": "security",
+      "why": "Regulators and data-residency regimes increasingly expect key custody to sit with the firm.",
+      "remediation": "Move regulated-class data to customer-managed keys with separation of duties.",
+      "failing_resources": 1,
+      "clouds": [
+        "aws"
+      ],
+      "risk_index": 3,
+      "sample": [
+        "aws:mbk-fraud-model-artifacts"
+      ],
+      "compliance": [
+        "NIST 800-53 SC-12",
+        "DORA Art. 9"
+      ]
+    },
+    {
+      "control_id": "SEC-010",
+      "title": "Customer-managed encryption keys rotate automatically",
+      "severity": "medium",
+      "pillar": "security",
+      "why": "Un-rotated keys lengthen the blast radius of any key exposure.",
+      "remediation": "Enable automatic rotation; track exceptions through the waiver register.",
+      "failing_resources": 1,
+      "clouds": [
+        "aws"
+      ],
+      "risk_index": 3,
+      "sample": [
+        "aws:key-legacy-batch"
+      ],
+      "compliance": [
+        "NIST 800-53 SC-12",
+        "PCI DSS 4.0 3.6"
+      ]
+    },
+    {
+      "control_id": "SEC-012",
+      "title": "Audit logs retained for at least 365 days",
+      "severity": "medium",
+      "pillar": "security",
+      "why": "Regulators and forensics routinely need look-back beyond 90 days.",
+      "remediation": "Set retention to >= 365 days hot/warm, longer in archive tiers where mandated.",
+      "failing_resources": 1,
+      "clouds": [
+        "azure"
+      ],
+      "risk_index": 3,
+      "sample": [
+        "azure:diag-export"
+      ],
+      "compliance": [
+        "NIST 800-53 AU-11",
+        "PCI DSS 4.0 10.5"
+      ]
+    },
+    {
+      "control_id": "PERF-001",
+      "title": "Compute right-sized (20-85% average CPU)",
+      "severity": "low",
+      "pillar": "performance_efficiency",
+      "why": "Both over- and under-provisioning cost money; one also costs customers.",
+      "remediation": "Right-size from utilization data; re-evaluate every quarter.",
+      "failing_resources": 3,
+      "clouds": [
+        "aws",
+        "azure"
+      ],
+      "risk_index": 3,
+      "sample": [
+        "aws:asg-batch-recon",
+        "azure:vmss-scoring",
+        "azure:vm-forgotten-poc"
+      ],
+      "compliance": []
+    },
+    {
+      "control_id": "SUS-001",
+      "title": "Workloads placed in low-carbon regions",
+      "severity": "low",
+      "pillar": "sustainability",
+      "why": "Region choice is the largest single lever on workload carbon intensity and is disclosure-relevant.",
+      "remediation": "Prefer low-carbon regions where latency and residency allow.",
+      "failing_resources": 3,
+      "clouds": [
+        "aws",
+        "azure"
+      ],
+      "risk_index": 3,
+      "sample": [
+        "aws:batch-reconciliation",
+        "azure:loan-origination",
+        "azure:credit-scoring"
+      ],
+      "compliance": []
+    },
+    {
+      "control_id": "COST-002",
+      "title": "Cost-allocation tags present",
+      "severity": "low",
+      "pillar": "cost_optimization",
+      "why": "Showback/chargeback fails when spend cannot be attributed.",
+      "remediation": "Enforce cost-center tags/labels with policy and tag-on-create.",
+      "failing_resources": 1,
+      "clouds": [
+        "azure"
+      ],
+      "risk_index": 1,
+      "sample": [
+        "azure:credit-scoring"
+      ],
+      "compliance": []
+    },
+    {
+      "control_id": "COST-004",
+      "title": "Steady-state workloads covered by commitments",
+      "severity": "low",
+      "pillar": "cost_optimization",
+      "why": "On-demand pricing on predictable load is the largest avoidable line item.",
+      "remediation": "Cover >= 60% of steady-state usage with savings plans / reservations / CUDs.",
+      "failing_resources": 1,
+      "clouds": [
+        "azure"
+      ],
+      "risk_index": 1,
+      "sample": [
+        "azure:credit-scoring"
+      ],
+      "compliance": []
+    }
+  ],
+  "expired_waivers": [
+    {
+      "control_id": "SEC-010",
+      "resource": "key-legacy-batch",
+      "owner": "ciso-office@meridian.example",
+      "justification": "Key bound to legacy batch format; re-key in Q1.",
+      "expires": "2026-09-30"
+    }
+  ],
+  "active_waivers": 1
+}

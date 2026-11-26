@@ -1,0 +1,119 @@
+{
+  "schema": "wafr.evidence/v1",
+  "cloud": "gcp",
+  "account": "proj-risk-analytics-77",
+  "alias": "mbk-risk-analytics",
+  "collected_at": "2026-11-26T06:00:00Z",
+  "source": "synthetic-example",
+  "resources": [
+    {
+      "type": "object_storage",
+      "id": "mbk-risk-datalake",
+      "props": {
+        "encrypted": true,
+        "cmk": true,
+        "public_access": false,
+        "versioning": true,
+        "data_class": "regulated"
+      }
+    },
+    {
+      "type": "object_storage",
+      "id": "mbk-ml-scratch",
+      "props": {
+        "encrypted": true,
+        "cmk": false,
+        "public_access": false,
+        "versioning": false,
+        "data_class": "internal"
+      }
+    },
+    {
+      "type": "relational_db",
+      "id": "cloudsql-risk-meta",
+      "props": {
+        "encrypted": true,
+        "multi_az": true,
+        "backup_retention_days": 7,
+        "public": false,
+        "deletion_protection": true,
+        "criticality": "tier1"
+      }
+    },
+    {
+      "type": "network_rule",
+      "id": "fw-allow-iap",
+      "props": {
+        "exposes_admin_to_internet": false
+      }
+    },
+    {
+      "type": "identity_account",
+      "id": "super-admin",
+      "props": {
+        "kind": "root",
+        "mfa_enabled": true
+      }
+    },
+    {
+      "type": "identity_account",
+      "id": "sa-dataflow",
+      "props": {
+        "kind": "service",
+        "key_age_days": 60
+      }
+    },
+    {
+      "type": "audit_log",
+      "id": "org-log-sink",
+      "props": {
+        "multi_region": true,
+        "log_integrity": true
+      }
+    },
+    {
+      "type": "kms_key",
+      "id": "ring-risk/key-datalake",
+      "props": {
+        "rotation_enabled": true
+      }
+    },
+    {
+      "type": "budget",
+      "id": "billing-budget",
+      "props": {
+        "has_alerts": true
+      }
+    },
+    {
+      "type": "compute_group",
+      "id": "mig-risk-engine",
+      "props": {
+        "zones": 3,
+        "autoscaling": true,
+        "criticality": "tier1",
+        "idle": false,
+        "avg_cpu_pct": 38,
+        "arch": "x86"
+      }
+    },
+    {
+      "type": "workload",
+      "id": "var-engine",
+      "props": {
+        "criticality": "tier1",
+        "iac_managed": true,
+        "runbook_linked": true,
+        "monitoring_alerts": true,
+        "has_owner_tag": true,
+        "has_cost_center_tag": true,
+        "slo_defined": true,
+        "dr_tested_days_ago": 60,
+        "load_tested_days_ago": 90,
+        "region_low_carbon": true,
+        "steady_state": true,
+        "commitment_coverage_pct": 72
+      }
+    }
+  ]
+}
